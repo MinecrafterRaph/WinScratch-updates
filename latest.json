@@ -1,0 +1,9 @@
+{
+  "version": "3.29.2",
+  "minimumVersion": "1.0.0",
+  "publishedAt": "2026-12-02T16:41:07.090Z",
+  "sha256": "6209dc3262cc5cb1821ad598845a246b39f8b6fae9c3faaa9de179e12694fcc7",
+  "signature": "RwgrhXMyjb2vXjLDIGLnegEEnPf3C9tLDf/G8CspcRbiQqIc1Rp/a2IAJfy9H6HnSb9flbB+nRFLFeWCjZEyln6WnKousKFYMkeENd3tvHCOeNOlJDj20xpD+qYpFrR0NZQ7V19wNMYsksHHEhJWekzZ2FcZtDHpowpgY/PjsDkl0bjZh20ext1vgYUM1UxwcFQo196JIibB3Q0D6jIHjJbgG4d7OdGBvhhoDBFCHb1W3SvA2VFlyCN1BMtbXXKCeS9cuSzsh/QWDnlKKzEFhkeZMF+5YL0zzwo82QUEkfBmOO04W3ru6TCv8cEfIjR2Hk7iNhnf+J9ZfH9qh8OABIAF3gMTzqWhXfzzpdiuylOg+t4znmXxUC/q8V3yHflaqBfvCaUyHZ9s9qWOAebSt/VdvGauSKSUJLDVEO6shnsQIwydozVS4Yqj/dtdgkn7dGcip+0dI+c0kfGV/KRdIgMdiinFRAVH+4yCsA0/N2qokskCAJmLSk1wY+RicIcE",
+  "notes": "WinScratch 3.29.2: Erster Installer und signierte automatische Updates.",
+  "artifact": "https://github.com/MinecrafterRaph/WinScratch-updates/releases/download/v3.29.2/WinScratch-3.29.2.zip"
+}
