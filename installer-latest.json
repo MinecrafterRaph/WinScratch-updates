@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "publishedAt": "2026-12-04T19:28:12.202Z",
+  "sha256": "f4eace6a381010176fa4be1f3294a68f0b6556d6ec9b1cc55dcff1ecfaf832cc",
+  "signature": "HNcF13h4/HTdSFoacmBHDG33d9Bli7/EK+LdQ3W2/b9ePTJtFxhza6wlzAGI4+qAU1Z4FGYxmPMbdNxnv0+3ev+3MUf+LXhpZxR3YF/QN3G+U2GCdWLZT/yZkyNKjQ2ulWwZfwHRVGl0oH48qgOSwyl+OcH28yHeKs/F3/TC9il/XXR017xtHiM4YztgigBcTFf9MqhpHSils2CY9Gw66AhPgv7eeHr6vQgN7rGoz0CeaBpBuXU0hBRNmsbAZ5zfuZF/s31J8VQVhgfSKLBmZO9WeyzhJqGN4VTTGCSRbsS9cKdCLxQDqfsElBr9zhz8qVkIONGlcQ7nJY+RFtzUpkW0WutGrye8pZPrGMok15qelN8ahXXST8QfKCielDVE+O11WZv/hRUsHG5YSixwUmg9NujYRetiiR28O2Tk3WQ7ciQi7M/WgXtrNR3toN0Q1XJo74HCioMqfdrR3uoBiP+y1rF/ROn1QSRTbNdNzgOV3tFQQ+Du3j3xsiZzlHko",
+  "notes": "Initial self-updating installer",
+  "artifact": "https://github.com/MinecrafterRaph/WinScratch-updates/releases/download/setup-v1.0.0/WinScratch-Setup-1.0.0.exe"
+}
