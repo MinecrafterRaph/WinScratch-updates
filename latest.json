@@ -1,9 +1,9 @@
 {
-  "version": "3.29.3",
+  "version": "3.29.4",
   "minimumVersion": "1.0.0",
-  "publishedAt": "2026-12-05T15:42:30.871Z",
-  "sha256": "9d8550627deb5df1d830f39493f835f54cb2e3b4492f22b655b4585637135d6f",
-  "signature": "NIsMLT1gb6kTyC2nOOTIX6NrmVM9TKHprqPoqpR9GJHcNT7MG365euq3TBOkoN1dz2klWMSC0Zl7teZhlGkGNWAPbaGnkzP8iceX4TtxXCFdiQo5Ru6IkOaSiSnDzRCLSdMy8wulc9AQu1QVX18Y7IE+1U8fsUu0HywVSYCkx88mykegcoADEDudSyY1Acd5aRVetReFlIErbP0DUo+HL2N0UpeNwY5pUPV8Zu++Bsm5FhCwyLcsHeN7ty4U8MXQGMpa/KJCvCq0UXxkFw8C9Frhk35NUVjSlB+3NpvC5SPlT6IXLK+50Eg4HiDftETQ8VFXudSgxVjG88HIWwNVq+9fZDSL2IC4DwyDHc6n/aBGPa4WucIKlsG0vDPFPTvIzh8t61ZXM074gHLX7fLP9o0y2352Ov78xI+Msz2JbrEcPasrcqvQzC3403GgLbs9v05IjdvHpRJIUKzYE9DPleyQKydTELfasajFRzfg4+nSkWnuxpkTzBwL2TdKtOte",
-  "notes": "WinScratch 3.29.3: CoopCoding mit gemeinsamer Blockbearbeitung und Cursorn.",
-  "artifact": "https://github.com/MinecrafterRaph/WinScratch-updates/releases/download/v3.29.3/WinScratch-3.29.3.zip"
+  "publishedAt": "2026-12-07T17:16:55.214Z",
+  "sha256": "bf9e2c6d75cc8d387c6c0348d5cfb22602357f2be3f6902e8ba3edaedcf47a85",
+  "signature": "IHuq1O+NLyHmMzhlG34jWk7layVbBksPu8+VFdvbUrwokHLi1F7gc9neyly04ddIyM6CdZvYYQvMKoEj2FcYl/uTRDU+RuUF7LxcIGTdEtavIzcLLuf8mQRvXR6MvjsdXNzOyex9RiwOd84QiMargDWjfLJ6Z4xPE6qwiYX+U5GsFrz6PzThjf9wJ/7/+w5MjA+kgw8JPXBFmYqOdqJHSe9MnEdXXNejV0MRpOctwHnz3TkT3Ih7nbM1XiNTS+vEOPDvtKKmGUrlAPZqPfeKDHD0cUdhg1jgOmqJzabBxiVNvYkMSwBhzJyDdm9cuyLxhskxzZEE0ub2trOQpUeJYzaKqdAZD/HnQp3oEsl+bF6Y795FxsBJV0/nOD55j/hKGzTA/dv8i/q19xysOhNPtvi8GkIBWZtui2vFb9xQ+wwk0SLyGw0vWFblAkGRvbXp8EUD2DWt7WFneygoD3lcE3k2FDw37x93V2lJ16YMdR+P4UZiK6LmJsWiQZPJWiMj",
+  "notes": "WinScratch 3.29.4: GitHub-Anmeldung beim Start, wenn Kontodaten fehlen.",
+  "artifact": "https://github.com/MinecrafterRaph/WinScratch-updates/releases/download/v3.29.4/WinScratch-3.29.4.zip"
 }
