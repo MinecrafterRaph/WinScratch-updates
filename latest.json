@@ -1,9 +1,9 @@
 {
-  "version": "3.29.5",
+  "version": "3.29.6",
   "minimumVersion": "1.0.0",
-  "publishedAt": "2026-12-07T18:41:07.425Z",
-  "sha256": "9293cd2ea0a680888ead0bb163feedba5be7966f8138a06df34ed729224bc687",
-  "signature": "LtBp8kFw4WTiP1GGje9Fy4hweRmfCjEJban68/ncnH2z4zl62FKWZe7cl7b1FuyelcTOxLc8fEO9pFnDaE+jFXc3t3lDujXoTcLlmBc4DEWO+q/n40yZMH/L38XjnJh5AbGe7VwO/P/sdx3iEM1IWHdIPUVoQoHz4JlizRLoIf4f1HJeyIIB4JVYB/YhBnyLlEFzPnfOXUg7k0VZCP7w2Lq5B0PpGiKQtEsAkHKXBhVYzBpGZc+9hR+AXbpEj3WP49+yBWTt++YvDXc99DGOzNQqUYV/MlBKilp/gHuuY6ToU6ttnKkSHiQ36ilRjbNu4V/YB4Pbw9kohSv90nXZWtr3pwl6HobOJ9URN9/+TraM/Wgwm4KJqYUjj0UNZEVkn9g1h3OymhfvqW3myMOOuJn8yKzAt+Qug+R6Dp+TiGT6euat2jPdZLTM5bSvlQIyHn7rFFhhnYEV3VGh1kpmk2kMjw2k9ooGFWes4f5SyBJDhTPyNjEMFdcfrrfWvOAW",
-  "notes": "WinScratch 3.29.5: Behebt die Laufzeit-Dateiliste im Updatepaket; öffnet die Anmeldung bei fehlenden oder ungültigen Kontodaten.",
-  "artifact": "https://github.com/MinecrafterRaph/WinScratch-updates/releases/download/v3.29.5/WinScratch-3.29.5.zip"
+  "publishedAt": "2026-12-09T20:09:49.512Z",
+  "sha256": "8b7996048f6beb15169256fc8588de97a1fe31205b528654d26ff379b296322d",
+  "signature": "PyE+DFy+tSKGiFKzHL8UXQ8mc1Tdq4LIAOcuGXQDL2HR5gNljCkLURDJhj+37zlhI4FECET+xmSlYkbHqAqz1Cwzga088OjJH9rrBe+LuV7iMxDMaSkBIAQ7bPL6eyZwfDwVdKy7TxvzAJYXd5N0KCS4mRK0TbOVkCa9wbHfnCT0QJKYMELoBKPe+vVoj86Kq3+jEN+9gVw3rr9WWCVnsZjUp+M5AJZRwYmjcnNNgT7ZAZus8hJah9AI1Uvnuid+lwKlIrRK5SYHTJnt4HeADM6QJ/72muqOmeqOq/pdVK3vg/RDxDsbeAKst0+/ZOpv9TxUAmNmri1X26/Yh6BgpmuXwNxKl7z86KDjd+v0F3zcidWE4a/uLY+Ui7XpAom488+N8mq5DGgPUQ5DndU05BGhQIRJGptZ0h5nfSwTPNBxdEXiHsXawr5Tr1ahO0WJ6F0Gj+qblvzUBrbaN5nuC0bm6rPXxQqEkxluZF+Xxkqi7JLmVa54LjiqISbLS+s6",
+  "notes": "WinScratch 3.29.6: Die KI analysiert vorhandenen Scratch-Code, kann Skripte gezielt ersetzen und Änderungen rückgängig machen.",
+  "artifact": "https://github.com/MinecrafterRaph/WinScratch-updates/releases/download/v3.29.6/WinScratch-3.29.6.zip"
 }
